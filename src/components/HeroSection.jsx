@@ -13,7 +13,7 @@ function HeroSection({ onNavigate, onSearch }) {
         ))}
       </div>
       <div className="hero__content">
-        <div className="hero__badge">🎬 AI-Powered Recommendations</div>
+        <div className="hero__badge">🎬 Personalized Recommendations</div>
         <h1 className="hero__title">
           Discover Your Next<br />
           <span className="hero__title-accent">Favorite Movie</span>

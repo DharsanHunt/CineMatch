@@ -1,3 +1,44 @@
+import inceptionPoster from "../Movie_Poster/Inception.png";
+import darkKnightPoster from "../Movie_Poster/The dark knight.jpg";
+import interstellarPoster from "../Movie_Poster/Interstellar.png";
+import pulpFictionPoster from "../Movie_Poster/Pulp Fiction.webp";
+import matrixPoster from "../Movie_Poster/The Matrix.jpg";
+import forrestGumpPoster from "../Movie_Poster/Forrest Gump.jpg";
+import shawshankPoster from "../Movie_Poster/the shawshank redemption.jpg";
+import fightClubPoster from "../Movie_Poster/fight club.jpg";
+import spiritedAwayPoster from "../Movie_Poster/Spirited Away.jpg";
+import notebookPoster from "../Movie_Poster/The Notebook.jpg";
+import madMaxPoster from "../Movie_Poster/Mad Max Fury Road.jpg";
+import conjuringPoster from "../Movie_Poster/The Conjuring.jpg";
+import laLaLandPoster from "../Movie_Poster/La La Land.jpg";
+import endgamePoster from "../Movie_Poster/Avengers Endgame.jpg";
+import toyStoryPoster from "../Movie_Poster/Toy Story.jpg";
+import silenceLambsPoster from "../Movie_Poster/The Silence of the Lambs.jpg";
+import godfatherPoster from "../Movie_Poster/The Godfather.png";
+import getOutPoster from "../Movie_Poster/Get Out.jpg";
+import yourNamePoster from "../Movie_Poster/Your Name.jpg";
+import johnWickPoster from "../Movie_Poster/John Wick.webp";
+import grandBudapestPoster from "../Movie_Poster/The Grand Budapest Hotel.jpg";
+import bladeRunnerPoster from "../Movie_Poster/Blade Runner 2049.jpg";
+import superbadPoster from "../Movie_Poster/Superbad.jpg";
+import hereditaryPoster from "../Movie_Poster/Hereditary.jpg";
+import titanicPoster from "../Movie_Poster/Titanic.jpg";
+import whiplashPoster from "../Movie_Poster/Whiplash.jpg";
+import spiderVersePoster from "../Movie_Poster/Spider-Man Into the Spider-Verse.png";
+import hangoverPoster from "../Movie_Poster/The Hangover.jpg";
+import arrivalPoster from "../Movie_Poster/Arrival.jpg";
+import prestigePoster from "../Movie_Poster/The Prestige.jpg";
+import cocoPoster from "../Movie_Poster/Coco.jpeg";
+import quietPlacePoster from "../Movie_Poster/A Quiet Place.jpg";
+import pridePrejudicePoster from "../Movie_Poster/Pride and Prejudice.jpg";
+import djangoPoster from "../Movie_Poster/Django Unchained.jpg";
+import stepBrothersPoster from "../Movie_Poster/Step Brothers.jpg";
+import dunePoster from "../Movie_Poster/Dune.jpg";
+import exorcistPoster from "../Movie_Poster/The Exorcist.jpg";
+import eternalSunshinePoster from "../Movie_Poster/Eternal Sunshine of the Spotless Mind.jpg";
+import eeaaoPoster from "../Movie_Poster/Everything Everywhere All at Once.jpg";
+import parasitePoster from "../Movie_Poster/parasite.jpg";
+
 const movies = [
   {
     id: 1,
@@ -6,7 +47,7 @@ const movies = [
     rating: 8.8,
     year: 2010,
     runtime: "148 min",
-    poster: "https://picsum.photos/seed/inception/400/600",
+    poster: inceptionPoster,
     description:
       "A skilled thief who steals secrets from people's dreams is offered a chance to have his criminal record erased if he can successfully perform inception — planting an idea in someone's subconscious.",
     tags: ["mind-bending", "dreams", "heist", "thriller"],
@@ -20,7 +61,7 @@ const movies = [
     rating: 9.0,
     year: 2008,
     runtime: "152 min",
-    poster: "https://picsum.photos/seed/darkknight/400/600",
+    poster: darkKnightPoster,
     description:
       "When the menace known as the Joker wreaks havoc on Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
     tags: ["superhero", "crime", "dark", "iconic"],
@@ -34,7 +75,7 @@ const movies = [
     rating: 8.6,
     year: 2014,
     runtime: "169 min",
-    poster: "https://picsum.photos/seed/interstellar/400/600",
+    poster: interstellarPoster,
     description:
       "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival as Earth becomes uninhabitable.",
     tags: ["space", "time", "emotional", "epic"],
@@ -48,7 +89,7 @@ const movies = [
     rating: 8.9,
     year: 1994,
     runtime: "154 min",
-    poster: "https://picsum.photos/seed/pulpfiction/400/600",
+    poster: pulpFictionPoster,
     description:
       "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
     tags: ["crime", "nonlinear", "cult-classic", "dialogue"],
@@ -62,7 +103,7 @@ const movies = [
     rating: 8.7,
     year: 1999,
     runtime: "136 min",
-    poster: "https://picsum.photos/seed/matrix/400/600",
+    poster: matrixPoster,
     description:
       "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to break free.",
     tags: ["cyberpunk", "action", "philosophy", "iconic"],
@@ -76,7 +117,7 @@ const movies = [
     rating: 8.8,
     year: 1994,
     runtime: "142 min",
-    poster: "https://picsum.photos/seed/forrestgump/400/600",
+    poster: forrestGumpPoster,
     description:
       "The story of a man with a low IQ who accomplishes great things in his life, and serves as a witness to and participant in many of the defining events of the 20th century.",
     tags: ["heartwarming", "history", "inspirational", "classic"],
@@ -90,7 +131,7 @@ const movies = [
     rating: 9.3,
     year: 1994,
     runtime: "142 min",
-    poster: "https://picsum.photos/seed/shawshank/400/600",
+    poster: shawshankPoster,
     description:
       "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
     tags: ["prison", "hope", "friendship", "masterpiece"],
@@ -104,7 +145,7 @@ const movies = [
     rating: 8.8,
     year: 1999,
     runtime: "139 min",
-    poster: "https://picsum.photos/seed/fightclub/400/600",
+    poster: fightClubPoster,
     description:
       "An insomniac office worker and a soap maker form an underground fight club that evolves into something much more dangerous.",
     tags: ["twist", "psychological", "dark", "cult-classic"],
@@ -118,7 +159,7 @@ const movies = [
     rating: 8.6,
     year: 2001,
     runtime: "125 min",
-    poster: "https://picsum.photos/seed/spiritedaway/400/600",
+    poster: spiritedAwayPoster,
     description:
       "During her family's move to the suburbs, a young girl wanders into a world of spirits and must find a way to free herself and her parents.",
     tags: ["fantasy", "japanese", "magical", "coming-of-age"],
@@ -132,7 +173,7 @@ const movies = [
     rating: 7.8,
     year: 2004,
     runtime: "123 min",
-    poster: "https://picsum.photos/seed/notebook/400/600",
+    poster: notebookPoster,
     description:
       "A poor young man falls in love with a rich girl, and their love endures through the years despite obstacles and separation.",
     tags: ["love-story", "emotional", "classic-romance", "tearjerker"],
@@ -146,7 +187,7 @@ const movies = [
     rating: 8.1,
     year: 2015,
     runtime: "120 min",
-    poster: "https://picsum.photos/seed/madmax/400/600",
+    poster: madMaxPoster,
     description:
       "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search of her homeland with the aid of a group of prisoners.",
     tags: ["post-apocalyptic", "chase", "intense", "visual-masterpiece"],
@@ -160,7 +201,7 @@ const movies = [
     rating: 7.5,
     year: 2013,
     runtime: "112 min",
-    poster: "https://picsum.photos/seed/conjuring/400/600",
+    poster: conjuringPoster,
     description:
       "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse.",
     tags: ["supernatural", "scary", "based-on-true-story", "suspense"],
@@ -174,7 +215,7 @@ const movies = [
     rating: 8.0,
     year: 2016,
     runtime: "128 min",
-    poster: "https://picsum.photos/seed/lalaland/400/600",
+    poster: laLaLandPoster,
     description:
       "A jazz musician and an aspiring actress fall in love while pursuing their dreams in Los Angeles.",
     tags: ["musical", "bittersweet", "beautiful", "dreams"],
@@ -188,7 +229,7 @@ const movies = [
     rating: 8.4,
     year: 2019,
     runtime: "181 min",
-    poster: "https://picsum.photos/seed/endgame/400/600",
+    poster: endgamePoster,
     description:
       "After the devastating events of Infinity War, the Avengers assemble once more to reverse Thanos's actions and restore balance to the universe.",
     tags: ["superhero", "epic", "emotional", "finale"],
@@ -202,7 +243,7 @@ const movies = [
     rating: 8.5,
     year: 2019,
     runtime: "132 min",
-    poster: "https://picsum.photos/seed/parasite/400/600",
+    poster: parasitePoster,
     description:
       "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
     tags: ["social-commentary", "twists", "dark-comedy", "masterpiece"],
@@ -216,7 +257,7 @@ const movies = [
     rating: 8.3,
     year: 1995,
     runtime: "81 min",
-    poster: "https://picsum.photos/seed/toystory/400/600",
+    poster: toyStoryPoster,
     description:
       "A cowboy doll is profoundly threatened and jealous when a new spaceman figure supplants him as top toy in a boy's room.",
     tags: ["pixar", "friendship", "adventure", "family"],
@@ -230,7 +271,7 @@ const movies = [
     rating: 8.6,
     year: 1991,
     runtime: "118 min",
-    poster: "https://picsum.photos/seed/silencelambs/400/600",
+    poster: silenceLambsPoster,
     description:
       "A young FBI cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer.",
     tags: ["psychological", "suspense", "iconic", "crime"],
@@ -244,7 +285,7 @@ const movies = [
     rating: 9.2,
     year: 1972,
     runtime: "175 min",
-    poster: "https://picsum.photos/seed/godfather/400/600",
+    poster: godfatherPoster,
     description:
       "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son.",
     tags: ["mafia", "family", "power", "classic"],
@@ -258,7 +299,7 @@ const movies = [
     rating: 7.7,
     year: 2017,
     runtime: "104 min",
-    poster: "https://picsum.photos/seed/getout/400/600",
+    poster: getOutPoster,
     description:
       "A young African American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception turns to terror.",
     tags: ["social-thriller", "suspense", "smart", "horror"],
@@ -272,7 +313,7 @@ const movies = [
     rating: 8.4,
     year: 2016,
     runtime: "106 min",
-    poster: "https://picsum.photos/seed/yourname/400/600",
+    poster: yourNamePoster,
     description:
       "Two teenagers share a profound, magical connection upon discovering they are swapping bodies, and embark on a quest to meet each other.",
     tags: ["anime", "romance", "beautiful", "emotional"],
@@ -286,7 +327,7 @@ const movies = [
     rating: 7.4,
     year: 2014,
     runtime: "101 min",
-    poster: "https://picsum.photos/seed/johnwick/400/600",
+    poster: johnWickPoster,
     description:
       "An ex-hitman comes out of retirement to track down the gangsters that killed his dog and took everything from him.",
     tags: ["revenge", "stylish", "gun-fu", "intense"],
@@ -300,7 +341,7 @@ const movies = [
     rating: 8.1,
     year: 2014,
     runtime: "99 min",
-    poster: "https://picsum.photos/seed/grandbudapest/400/600",
+    poster: grandBudapestPoster,
     description:
       "A writer encounters the owner of an aging hotel, who tells him of his early years serving as a lobby boy and his relationship with the hotel's legendary concierge.",
     tags: ["quirky", "visually-stunning", "witty", "adventure"],
@@ -314,7 +355,7 @@ const movies = [
     rating: 8.0,
     year: 2017,
     runtime: "164 min",
-    poster: "https://picsum.photos/seed/bladerunner/400/600",
+    poster: bladeRunnerPoster,
     description:
       "A young blade runner discovers a long-buried secret that has the potential to plunge what's left of society into chaos.",
     tags: ["dystopian", "neo-noir", "philosophical", "visual-masterpiece"],
@@ -328,7 +369,7 @@ const movies = [
     rating: 7.6,
     year: 2007,
     runtime: "113 min",
-    poster: "https://picsum.photos/seed/superbad/400/600",
+    poster: superbadPoster,
     description:
       "Two co-dependent high school seniors are forced to deal with separation anxiety after their plan to stage a booze-fueled party goes awry.",
     tags: ["teen", "hilarious", "coming-of-age", "party"],
@@ -342,7 +383,7 @@ const movies = [
     rating: 7.3,
     year: 2018,
     runtime: "127 min",
-    poster: "https://picsum.photos/seed/hereditary/400/600",
+    poster: hereditaryPoster,
     description:
       "A grieving family is haunted by tragic and disturbing occurrences after the death of their secretive grandmother.",
     tags: ["disturbing", "supernatural", "family", "terrifying"],
@@ -356,7 +397,7 @@ const movies = [
     rating: 7.9,
     year: 1997,
     runtime: "194 min",
-    poster: "https://picsum.photos/seed/titanic/400/600",
+    poster: titanicPoster,
     description:
       "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated Titanic.",
     tags: ["epic", "tragedy", "love-story", "historical"],
@@ -370,7 +411,7 @@ const movies = [
     rating: 8.5,
     year: 2014,
     runtime: "106 min",
-    poster: "https://picsum.photos/seed/whiplash/400/600",
+    poster: whiplashPoster,
     description:
       "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by a ruthless instructor.",
     tags: ["intense", "music", "ambition", "psychological"],
@@ -384,7 +425,7 @@ const movies = [
     rating: 8.4,
     year: 2018,
     runtime: "117 min",
-    poster: "https://picsum.photos/seed/spiderverse/400/600",
+    poster: spiderVersePoster,
     description:
       "Teen Miles Morales becomes the Spider-Man of his dimension and crosses paths with his counterparts from other universes.",
     tags: ["superhero", "innovative", "colorful", "groundbreaking"],
@@ -398,7 +439,7 @@ const movies = [
     rating: 7.7,
     year: 2009,
     runtime: "100 min",
-    poster: "https://picsum.photos/seed/hangover/400/600",
+    poster: hangoverPoster,
     description:
       "Three buddies wake up from a bachelor party in Las Vegas with no memory of the previous night and the bachelor missing.",
     tags: ["hilarious", "wild", "vegas", "mystery"],
@@ -412,7 +453,7 @@ const movies = [
     rating: 7.9,
     year: 2016,
     runtime: "116 min",
-    poster: "https://picsum.photos/seed/arrival/400/600",
+    poster: arrivalPoster,
     description:
       "A linguist is recruited by the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",
     tags: ["aliens", "linguistics", "emotional", "mind-bending"],
@@ -426,7 +467,7 @@ const movies = [
     rating: 8.5,
     year: 2006,
     runtime: "130 min",
-    poster: "https://picsum.photos/seed/prestige/400/600",
+    poster: prestigePoster,
     description:
       "Two rival magicians engage in competitive one-upmanship in an attempt to create the ultimate stage illusion.",
     tags: ["magic", "rivalry", "twist", "obsession"],
@@ -440,7 +481,7 @@ const movies = [
     rating: 8.4,
     year: 2017,
     runtime: "105 min",
-    poster: "https://picsum.photos/seed/coco/400/600",
+    poster: cocoPoster,
     description:
       "Aspiring musician Miguel enters the Land of the Dead to find his great-great-grandfather and prove his family wrong about music.",
     tags: ["family", "music", "emotional", "beautiful"],
@@ -454,7 +495,7 @@ const movies = [
     rating: 7.5,
     year: 2018,
     runtime: "90 min",
-    poster: "https://picsum.photos/seed/quietplace/400/600",
+    poster: quietPlacePoster,
     description:
       "In a post-apocalyptic world, a family must navigate their lives in silence to avoid mysterious creatures that hunt by sound.",
     tags: ["survival", "tense", "family", "creatures"],
@@ -468,7 +509,7 @@ const movies = [
     rating: 7.8,
     year: 2005,
     runtime: "129 min",
-    poster: "https://picsum.photos/seed/pride/400/600",
+    poster: pridePrejudicePoster,
     description:
       "Sparks fly when spirited Elizabeth Bennet meets single, rich, and proud Mr. Darcy in this adaptation of Jane Austen's beloved novel.",
     tags: ["period", "witty", "love-story", "british"],
@@ -482,7 +523,7 @@ const movies = [
     rating: 8.4,
     year: 2012,
     runtime: "165 min",
-    poster: "https://picsum.photos/seed/django/400/600",
+    poster: djangoPoster,
     description:
       "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
     tags: ["western", "revenge", "stylish", "intense"],
@@ -496,7 +537,7 @@ const movies = [
     rating: 6.9,
     year: 2008,
     runtime: "98 min",
-    poster: "https://picsum.photos/seed/stepbrothers/400/600",
+    poster: stepBrothersPoster,
     description:
       "Two aimless middle-aged losers still living at home are forced against their will to become roommates when their parents marry.",
     tags: ["hilarious", "absurd", "quotable", "slapstick"],
@@ -510,7 +551,7 @@ const movies = [
     rating: 8.0,
     year: 2021,
     runtime: "155 min",
-    poster: "https://picsum.photos/seed/dune/400/600",
+    poster: dunePoster,
     description:
       "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset while its heir becomes troubled by visions of a dark future.",
     tags: ["epic", "desert", "political", "visual-masterpiece"],
@@ -524,7 +565,7 @@ const movies = [
     rating: 8.1,
     year: 1973,
     runtime: "122 min",
-    poster: "https://picsum.photos/seed/exorcist/400/600",
+    poster: exorcistPoster,
     description:
       "When a young girl is possessed by a mysterious entity, her mother seeks the help of two Catholic priests to save her.",
     tags: ["classic", "possession", "terrifying", "supernatural"],
@@ -538,7 +579,7 @@ const movies = [
     rating: 8.3,
     year: 2004,
     runtime: "108 min",
-    poster: "https://picsum.photos/seed/eternalsunshine/400/600",
+    poster: eternalSunshinePoster,
     description:
       "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories.",
     tags: ["surreal", "emotional", "unique", "mind-bending"],
@@ -552,7 +593,7 @@ const movies = [
     rating: 8.0,
     year: 2022,
     runtime: "139 min",
-    poster: "https://picsum.photos/seed/eeaao/400/600",
+    poster: eeaaoPoster,
     description:
       "A middle-aged Chinese immigrant is swept up in an insane adventure in which she alone can save the multiverse by exploring other universes and connecting with the lives she could have led.",
     tags: ["multiverse", "family", "emotional", "creative"],

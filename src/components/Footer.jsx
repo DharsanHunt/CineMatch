@@ -9,7 +9,7 @@ function Footer() {
               <span className="footer__logo-text">Cine<span className="footer__logo-accent">Match</span></span>
             </div>
             <p className="footer__description">
-              CineMatch is your AI-powered movie discovery platform. Find your next favorite film with personalized recommendations.
+              CineMatch is your movie discovery platform. Find your next favorite film with personalized recommendations.
             </p>
             <div className="footer__social">
               <a href="#" className="footer__social-link" aria-label="Twitter">𝕏</a>

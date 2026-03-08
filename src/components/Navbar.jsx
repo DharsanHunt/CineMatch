@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-function Navbar({ activeSection, onNavigate, watchlistCount }) {
+function Navbar({ activeSection, onNavigate, watchlistCount, onRandomMovie }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -45,6 +45,11 @@ function Navbar({ activeSection, onNavigate, watchlistCount }) {
               </button>
             </li>
           ))}
+          <li className="navbar__item">
+            <button className="navbar__link navbar__random-btn" onClick={onRandomMovie}>
+              🎲 Random
+            </button>
+          </li>
         </ul>
 
         <button

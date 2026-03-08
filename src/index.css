@@ -236,6 +236,20 @@ img {
   padding: 0 6px;
 }
 
+.navbar__random-btn {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary, #e67e22));
+  color: white !important;
+  border-radius: 20px;
+  padding: 6px 16px !important;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.navbar__random-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 12px rgba(229, 62, 62, 0.4);
+}
+
 .navbar__hamburger {
   display: none;
   flex-direction: column;

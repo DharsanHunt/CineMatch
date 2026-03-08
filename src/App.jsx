@@ -41,12 +41,23 @@ function App() {
     }
   }, [watchlist]);
 
-  // Scroll progress indicator
+  // Scroll progress indicator + active section detection
   useEffect(() => {
+    const sectionIds = ['home', 'explore', 'genres', 'recommendations', 'watchlist'];
+
     const handleScroll = () => {
       const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
       const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
       setScrollProgress(progress);
+
+      const offset = 150;
+      for (let i = sectionIds.length - 1; i >= 0; i--) {
+        const el = document.getElementById(sectionIds[i]);
+        if (el && el.getBoundingClientRect().top <= offset) {
+          setActiveSection(sectionIds[i]);
+          break;
+        }
+      }
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -74,10 +85,7 @@ function App() {
   // Filter movies based on search and genre
   const filteredMovies = movies.filter((movie) => {
     const matchesSearch = searchQuery === '' ||
-      movie.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      movie.genre.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      movie.tags.some(tag => tag.toLowerCase().includes(searchQuery.toLowerCase())) ||
-      movie.description.toLowerCase().includes(searchQuery.toLowerCase());
+      movie.title.toLowerCase().includes(searchQuery.toLowerCase());
 
     const matchesGenre = activeGenre === 'All' || movie.genre === activeGenre;
 
@@ -87,6 +95,12 @@ function App() {
   // View movie details
   const handleViewDetails = useCallback((movie) => {
     setSelectedMovie(movie);
+  }, []);
+
+  // Random movie
+  const handleRandomMovie = useCallback(() => {
+    const randomIndex = Math.floor(Math.random() * movies.length);
+    setSelectedMovie(movies[randomIndex]);
   }, []);
 
   // Toggle watchlist
@@ -145,6 +159,7 @@ function App() {
         activeSection={activeSection}
         onNavigate={handleNavigate}
         watchlistCount={watchlist.length}
+        onRandomMovie={handleRandomMovie}
       />
 
       {/* Hero */}
